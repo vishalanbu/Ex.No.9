@@ -271,6 +271,7 @@ def main():
 
     if not all([subject, background, colours,
                 lighting
+```
 17. RESULT
 
 The experiment was successfully designed to explore different prompting techniques for AI-based image and video generation.
